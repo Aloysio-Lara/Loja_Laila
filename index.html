@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laila Modas - Produtos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Laila Modas</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Produtos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Gerenciar Produtos</h2>
+
+        <div class="product-form">
+            <h3>Adicionar/Editar Produto</h3>
+            <form id="product-form">
+                <input type="hidden" id="product-id">
+                <label for="product-name">Nome do Produto:</label>
+                <input type="text" id="product-name" required>
+
+                <label for="product-price">Preço:</label>
+                <input type="number" id="product-price" step="0.01" required>
+
+                <label for="product-image">Imagem do Produto:</label>
+                <input type="file" id="product-image" accept="image/*" required>
+
+                <button type="submit">Salvar Produto</button>
+            </form>
+        </div>
+
+        <div class="product-list">
+            <h3>Lista de Produtos</h3>
+            <ul id="products">
+                </ul>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
